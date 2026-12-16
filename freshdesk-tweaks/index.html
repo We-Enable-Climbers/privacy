@@ -19,7 +19,7 @@
 <body>
 
 <h1>Privacybeleid — Freshdesk Tweaks</h1>
-<p class="sub">Chrome-extensie · versie 1.6.0 · laatst bijgewerkt 24 november 2026 · <a href="#en">English below</a></p>
+<p class="sub">Chrome-extensie · versie 1.12.0 · laatst bijgewerkt 16 december 2026 · <a href="#en">English below</a></p>
 
 <p>Freshdesk Tweaks is een interne Chrome-extensie van We Enable Climbers BV voor de eigen
 medewerkers die met onze Freshdesk-helpdesk werken. De extensie werkt alleen op
@@ -28,7 +28,8 @@ medewerkers die met onze Freshdesk-helpdesk werken. De extensie werkt alleen op
 <h2>Wat de extensie bewaart</h2>
 <ul>
   <li>Je eigen instellingen: welke aanpassingen aan staan, waarop gegroepeerd wordt, welke groepen
-      zijn ingeklapt en je standaard afzenderadres voor nieuwe e-mails. Alleen in je eigen Chrome
+      zijn ingeklapt, je standaard afzenderadres en standaard groep voor nieuwe e-mails,
+      en de plek en grootte van het pop-outvenster. Alleen in je eigen Chrome
       (via Chrome-synchronisatie ook in Chrome op je andere computers met hetzelfde account).</li>
   <li>Een toegangscode voor de Snooze-functie, normaal centraal ingesteld door de beheerder. Dit is
       geen wachtwoord en geen persoonlijke Freshdesk-sleutel.</li>
@@ -39,15 +40,28 @@ medewerkers die met onze Freshdesk-helpdesk werken. De extensie werkt alleen op
 bestaande Freshdesk-login) en toont hem in het zijpaneel van Chrome. Het bestand blijft in je
 browser en wordt nergens anders heen gestuurd of bewaard.</p>
 
+<h2>Pop-outvenster</h2>
+<p>Open je een antwoord of notitie in het pop-outvenster, dan geeft de extensie je tekst door van het ene
+Freshdesk-venster naar het andere. Dat gebeurt binnen je eigen Chrome. De tekst staat daarbij alleen
+tijdelijk in het geheugen van de browser. Versturen doet Freshdesk zelf, zoals altijd.</p>
+
 <h2>Wat de extensie verstuurt</h2>
-<p>Alleen als je op <strong>Snooze</strong> of <strong>Nu wakker maken</strong> klikt: het
-ticketnummer, de gekozen datum en een eventuele reden. Dit gaat naar een Google Apps Script van
-We Enable Climbers BV, dat vervolgens dat ene ticket in onze eigen Freshdesk aanpast. Er wordt
-niets anders verstuurd.</p>
+<p>Voor de Snooze-knop gaat er informatie naar een Google Apps Script van We Enable Climbers BV, dat het
+ticket in onze eigen Freshdesk opzoekt of aanpast:</p>
+<ul>
+  <li>Open je een ticket: het ticketnummer, om te zien of het ticket gesnoozed is.</li>
+  <li>Klik je op <strong>Snooze</strong>: het ticketnummer, de gekozen datum, een eventuele reden en je naam. Je naam
+      staat daarna in de notitie bij het ticket.</li>
+  <li>Klik je op <strong>Nu wakker maken</strong>: het ticketnummer.</li>
+</ul>
+<p>Beantwoord je een agenda-uitnodiging met Ja, Misschien of Nee, dan opent de extensie de antwoordlink van
+Google Agenda uit die uitnodiging. Google geeft je antwoord door aan de organisator.</p>
+<p>Verder verstuurt de extensie niets.</p>
 
 <h2>Wat de extensie niet doet</h2>
 <ul>
-  <li>Geen gegevens naar derden of naar partijen buiten We Enable Climbers BV.</li>
+  <li>Geen gegevens naar derden of naar partijen buiten We Enable Climbers BV, behalve je eigen antwoord
+      op een agenda-uitnodiging (zie hierboven).</li>
   <li>Geen verkoop of gebruik van gegevens voor reclame, profilering of kredietbeoordeling.</li>
   <li>Geen tracking of analytics.</li>
 </ul>
@@ -59,14 +73,14 @@ niets anders verstuurd.</p>
 
 <h1 id="en" lang="en">Privacy policy — Freshdesk Tweaks</h1>
 <div lang="en">
-<p class="sub">Chrome extension · version 1.6.0 · last updated 24 November 2026</p>
+<p class="sub">Chrome extension · version 1.12.0 · last updated 16 December 2026</p>
 
 <p>Freshdesk Tweaks is an internal Chrome extension by We Enable Climbers BV for its own staff
 working in our Freshdesk helpdesk. It only runs on <code>support.weenableclimbers.nl/a/</code> and
 <code>weenableclimbers.freshdesk.com/a/</code>.</p>
 
-<p><strong>Stored:</strong> the user's own settings (including their preferred From address for new
-emails), and an access code for the Snooze feature (normally set by the administrator via Chrome
+<p><strong>Stored:</strong> the user's own settings (including their preferred From address and group for new emails, and the
+size and position of the pop-out window), and an access code for the Snooze feature (normally set by the administrator via Chrome
 policy) — not a password or personal Freshdesk key. In the user's own Chrome only (synced by Chrome
 to their own profile).</p>
 
@@ -74,11 +88,19 @@ to their own profile).</p>
 it from our own Freshdesk (using the user's existing Freshdesk login) and shows it in Chrome's side
 panel. The file stays in the browser; it is not sent anywhere else or stored.</p>
 
-<p><strong>Sent:</strong> only when the user clicks Snooze or "Nu wakker maken": the ticket number,
-the chosen date and an optional reason, to a Google Apps Script owned by We Enable Climbers BV,
-which updates that one ticket in our own Freshdesk. Nothing else is sent.</p>
+<p><strong>Pop-out window:</strong> when the user opens a reply or note in the pop-out window, the extension passes the text
+from one Freshdesk window to the other within the user's own Chrome, keeping it in the browser's memory
+only temporarily. Freshdesk itself sends the message, as always.</p>
 
-<p><strong>Not done:</strong> no data is shared with third parties, sold, or used for advertising,
+<p><strong>Sent:</strong> for the Snooze button, to a Google Apps Script owned by We Enable Climbers BV that looks up or
+updates the ticket in our own Freshdesk: the ticket number when a ticket is opened (to see whether it is
+snoozed) or when "Nu wakker maken" is clicked; and on Snooze the ticket number, the chosen date, an
+optional reason and the agent's name, which is shown in the note on the ticket. When the user answers a
+calendar invitation, the extension opens the Google Calendar answer link from that invitation, and Google
+passes the answer on to the organiser. Nothing else is sent.</p>
+
+<p><strong>Not done:</strong> apart from the user's own answer to a calendar invitation, no data is shared with third
+parties. No data is sold or used for advertising,
 profiling or credit decisions. No tracking or analytics.</p>
 
 <p><strong>Contact:</strong> We Enable Climbers BV —
